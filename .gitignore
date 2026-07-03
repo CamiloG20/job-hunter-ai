@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Base de datos local (NO SUBIR porque contiene tu API Key y CV personal)
+backend/data/
+
+# Archivos de log
+*.log
+npm-debug.log*
+
+# Archivos generados
+cv_camilo_escudero.html
